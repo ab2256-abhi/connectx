@@ -1,0 +1,6 @@
+{
+  "name": "ConnectX",
+  "description": "Connect without boundaries. A real-time group messaging platform with instant rooms, presence, and end-to-end database security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
